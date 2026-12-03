@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Saud Ghani 👋
 
-<!--
-**SaudGhani/SaudGhani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## AI & Data Science Graduate
 
-Here are some ideas to get you started:
+Recent AI & Data Science graduate with an interest in machine learning, data science, data analytics and artificial intelligence. Passionate about exploring data, developing intelligent solutions and applying technical skills to solve real-world problems. Currently building projects and expanding my knowledge across the field.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+
+### Programming Languages
+- Python
+- SQL
+
+### Data Analysis & Manipulation
+- NumPy
+- Pandas
+- Data Cleaning
+- Exploratory Data Analysis (EDA)
+  
+### Data Visualisation & Applications
+- Matplotlib
+- Seaborn
+- Streamlit
+
+### Machine Learning
+- Scikit-learn
+- K-Nearest Neighbours (KNN)
+- Linear Regression
+- Decision Trees
+- Random Forests
+- Naive Bayes
+- K-Means Clustering
+
+## Tools & Technologies
+- Jupyter Notebook
+- Visual Studio Code
+- Git
+- GitHub
